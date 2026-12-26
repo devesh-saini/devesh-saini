@@ -2,7 +2,7 @@
 <!-- ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=200&size=12&pause=100&color=fbfbfb&lines=-----------------------------) -->
 <!-- ![til](./wall1.gif) -->
 
-### Visit my site 👉 <a href="https://deveshsaini.co.in">deveshsaini.co.in</a>
+Visit my site 👉 <a href="https://deveshsaini.co.in">deveshsaini.co.in</a>
 
 **`🚀 Blending AI, automation, and creativity to build smart, human-centered systems.`**
 
