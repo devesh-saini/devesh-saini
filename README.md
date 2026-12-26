@@ -2,7 +2,7 @@
 <!-- ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=200&size=12&pause=100&color=fbfbfb&lines=-----------------------------) -->
 <!-- ![til](./wall1.gif) -->
 
-Visit my site 👉 <a href="https://deveshsaini.co.in">deveshsaini.co.in</a>
+Visit my site 👉 <a href="https://deveshsaini.co.in" target="_blank">deveshsaini.co.in</a>
 
 **`🚀 Blending AI, automation, and creativity to build smart, human-centered systems.`**
 
@@ -27,21 +27,21 @@ I enjoy building things that think and adapt. My work revolves around AI 🤖, a
 <table>
   <tr>
     <td>
-      <a href="https://medium.com/@deveshsaini369/propositional-chunking-creating-better-embeddings-for-rag-2c964f1acb62" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/propositional-chunking-creating-better-embeddings-for-rag-2c964f1acb62" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*i4rJ-Dn4z9iRCibfCz-zoA.png" alt="Propositional Chunking" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
       </a>
       <sub><b>Propositional Chunking</b></sub>
     </td>
     <td>
-      <a href="https://medium.com/@deveshsaini369/tcp-and-beyond-fab6a4470f0f" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/tcp-and-beyond-fab6a4470f0f" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*hGVk-1kW0FOtjlsfA6L93A.jpeg" alt="TCP and Beyond" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
       </a>
       <sub><b>TCP and Beyond</b></sub>
     </td>
     <td>
-      <a href="https://medium.com/@deveshsaini369/next-js-folder-structure-ef796f924d14" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/next-js-folder-structure-ef796f924d14" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*xEDnVn9IDf5uU2Ae6x6wiw@2x.jpeg" alt="Next.js folder structure" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
       </a>
@@ -50,21 +50,21 @@ I enjoy building things that think and adapt. My work revolves around AI 🤖, a
   </tr>
   <tr>
     <td>
-      <a href="https://medium.com/@deveshsaini369/udp-deep-dive-e35cc4d23ee8" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/udp-deep-dive-e35cc4d23ee8" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Bz5Sdc3uUV4h-PV49Yk2Bw.png" alt="UDP Deep Dive" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
       </a>
       <sub><b>UDP Deep Dive</b></sub>
     </td>
     <td>
-      <a href="https://medium.com/@deveshsaini369/understanding-solid-principles-in-software-development-eff78f25aa09" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/understanding-solid-principles-in-software-development-eff78f25aa09" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:1200/format:webp/1*CuHQjHgCXSW12U-GVoECXA.png" alt="Understanding SOLID Principles" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
         </a>
         <sub><b>Understanding SOLID Principles</b></sub>
     </td>
     <td>
-      <a href="https://medium.com/@deveshsaini369/osi-model-f41693ac503f" style="color: white; text-decoration: none;">
+      <a href="https://medium.com/@deveshsaini369/osi-model-f41693ac503f" style="color: white; text-decoration: none;" target="_blank">
         <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*er5InhuUsMN8yaAJtbgpDQ@2x.jpeg" alt="OSI Model" width="300" height="170" style="border-radius:10px; object-fit:cover; display:block;"/>
         <br/>
         </a>
